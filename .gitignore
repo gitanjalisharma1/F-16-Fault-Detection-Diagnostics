@@ -1,0 +1,6 @@
+*.slxc
+*.asv
+*.slx.original
+*.autosave
+slprj/
+F16v4_*/
